@@ -95,7 +95,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 <summary>Anonymous credentials <span class="count">1 paper</span></summary>
 <div class="pubs">
   <div class="pub">
-    <div class="year">2024</div>
+    <div class="year">2025</div>
     <div>
       <p class="title"><a href="/publication/LGW24b">Improving Efficiency and Security of Camenisch–Lysyanskaya Signatures for Anonymous Credential Systems</a></p>
       <p class="meta"><span class="venue">Computer Standards &amp; Interfaces</span> · Loh, Guo, Susilo</p>
@@ -122,6 +122,46 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
       <p class="title"><a href="/publication/NPL+19">PrivDPI: Privacy-Preserving Encrypted Traffic Inspection with Reusable Obfuscated Rules</a></p>
       <p class="meta"><span class="venue">CCS</span> · Ning, Poh, Loh, Chia, Chang</p>
       <p class="links"><a href="https://j7sz.github.io/files/NPL+19.pdf">Paper</a><a href="https://j7sz.github.io/files/PrivDPI_slide.pdf">Slides</a></p>
+    </div>
+  </div>
+</div>
+</details>
+
+<details class="pub-group">
+<summary>Optimistic Fair Exchange Protocols <span class="count">3 papers</span></summary>
+<div class="pubs">
+  <div class="pub">
+    <div class="year">2019</div>
+    <div>
+      <p class="title"><a href="/publication/LHT19">A Generic Framework for Accountable Optimistic Fair Exchange Protocol</a></p>
+      <p class="meta">Symmetry · Loh, Heng, Tan</p>
+    </div>
+  </div>
+  <div class="pub">
+    <div class="year">2018</div>
+    <div>
+      <p class="title"><a href="/publication/LHT18">A Generic Framework for Accountable Optimistic Fair Exchange Protocol</a></p>
+      <p class="meta">ISPEC · Loh, Heng, Tan</p>
+    </div>
+  </div>
+  <div class="pub">
+    <div class="year">2017</div>
+    <div>
+      <p class="title"><a href="/publication/LHT17">A Survey on Optimistic Fair Exchange Protocol and Its Variants</a></p>
+      <p class="meta">ICoICT · Loh, Heng, Tan</p>
+    </div>
+  </div>
+</div>
+</details>
+
+<details class="pub-group">
+<summary>Undeniable Signatures <span class="count">1 paper</span></summary>
+<div class="pubs">
+  <div class="pub">
+    <div class="year">2020</div>
+    <div>
+      <p class="title"><a href="/publication/LHTK20">A Note on the Invisibility and Anonymity of Undeniable Signature Schemes</a></p>
+      <p class="meta">WISA 2019 (proceedings 2020) · Loh, Heng, Tan, Kurosawa</p>
     </div>
   </div>
 </div>
