@@ -7,6 +7,14 @@ redirect_from:
   - /about.html
 ---
 
+<section class="research-hero" aria-label="Research overview">
+  <p class="hero-kicker">Applied cryptography / Information security</p>
+  <h2>From security proofs<br>to practical deployment.</h2>
+  <p>Research Fellow · Singapore Institute of Technology</p>
+  <div class="hero-actions"><a href="#research-areas">Explore research</a><a href="/publications/">Publications</a><a href="/cv/">Curriculum vitae</a></div>
+  <div class="hero-metrics"><div><strong>10</strong><span>Publications listed</span></div><div><strong>6</strong><span>Research areas</span></div><div><strong>2</strong><span>Best paper awards</span></div></div>
+</section>
+
 <div class="toolbar">
   <button onclick="document.querySelectorAll('.page__content details').forEach(function(d){d.open=true})">Expand all</button>
   <span>·</span>
@@ -51,8 +59,8 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 </div>
 </details>
 
-<details class="sec" open>
-<summary><span class="eyebrow">Research output</span><span class="sec-title">Publications, by research areas</span></summary>
+<details class="sec" id="research-areas" open>
+<summary><span class="eyebrow">Research output</span><span class="sec-title">Research areas</span></summary>
 <div class="sec-body">
 
 <details class="pub-group" open>
