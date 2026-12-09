@@ -710,3 +710,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .masthead .portfolio-desktop-links { display:none; }
   .masthead .portfolio-mobile-menu { display:block; }
 }
+
+/* Center the profile image independently of theme image alignment. */
+@media screen and (min-width: 1024px) {
+  .sidebar .profile-card .author__avatar { display: flex; justify-content: center; align-items: center; width: 100%; margin: 0 auto; }
+  .sidebar .profile-card .author__avatar img { display: block; margin: 0 auto; float: none; object-fit: contain; }
+}
