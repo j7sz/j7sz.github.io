@@ -41,13 +41,3 @@ Professional Experience
   * Multimedia University, Malaysia
   * Teaching and Research
 
-Awards and Honours
-======
-* Best Paper Award, ACISP 2024
-* Best Paper Award, ESORICS 2020
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
