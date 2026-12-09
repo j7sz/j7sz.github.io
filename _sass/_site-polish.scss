@@ -716,3 +716,34 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .sidebar .profile-card .author__avatar { display: flex; justify-content: center; align-items: center; width: 100%; margin: 0 auto; }
   .sidebar .profile-card .author__avatar img { display: block; margin: 0 auto; float: none; object-fit: contain; }
 }
+
+/* Mobile contact links expand in the profile card, never over page content. */
+@media screen and (max-width: 1023px) {
+  .sidebar .profile-card .author__urls-wrapper {
+    flex: 1 0 100%;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    text-align: left;
+  }
+  .sidebar .profile-card .author__urls-wrapper button,
+  .sidebar .profile-card .author__urls-wrapper button:hover,
+  .sidebar .profile-card .author__urls-wrapper button:focus {
+    color: #fff;
+    width: 100%;
+  }
+  .sidebar .profile-card .author__urls {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: .65rem 0 0;
+    padding: .35rem .65rem;
+    box-shadow: none;
+    border-radius: 8px;
+  }
+  .sidebar .profile-card .author__urls::before,
+  .sidebar .profile-card .author__urls::after { display: none; }
+  .sidebar .profile-card .author__urls.is--visible { display: block; }
+}
