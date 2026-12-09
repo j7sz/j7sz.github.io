@@ -1,23 +1,21 @@
 {% include base_path %}
-
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav" aria-label="Main navigation">
-        <button type="button" aria-label="More navigation links"><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/"><span class="nav-monogram" aria-hidden="true">JL</span><span>{{ site.title }}</span></a></li>
+    <nav class="portfolio-nav" aria-label="Main navigation">
+      <a class="portfolio-brand" href="{{ base_path }}/"><span class="nav-monogram" aria-hidden="true">JL</span><span>{{ site.title }}</span></a>
+      <details class="portfolio-mobile-menu">
+        <summary aria-label="Toggle navigation">Menu <span aria-hidden="true">☰</span></summary>
+        <div class="portfolio-mobile-links">
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+          <a href="{% unless link.url contains 'http' %}{{ base_path }}{% endunless %}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
           {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+        </div>
+      </details>
+      <div class="portfolio-desktop-links">
+        {% for link in site.data.navigation.main %}
+        <a href="{% unless link.url contains 'http' %}{{ base_path }}{% endunless %}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </nav>
   </div>
 </div>
