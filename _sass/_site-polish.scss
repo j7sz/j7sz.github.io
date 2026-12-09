@@ -695,3 +695,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .masthead .masthead__menu-item--lg { padding-right: .3rem; }
   .masthead .masthead__menu-item--lg a { font-size: .85rem; }
 }
+
+/* Independent responsive navigation: no greedy-nav width calculation. */
+.masthead .portfolio-nav { display:flex; align-items:center; justify-content:space-between; gap:1rem; width:100%; min-height:40px; }
+.masthead .portfolio-brand { display:flex; align-items:center; gap:.65rem; color:#153b52; font-weight:700; white-space:nowrap; text-decoration:none; }
+.masthead .portfolio-desktop-links { display:flex; align-items:center; justify-content:flex-end; gap:.25rem; }
+.masthead .portfolio-desktop-links a, .masthead .portfolio-mobile-links a { color:#536879; font-size:.85rem; font-weight:600; padding:.55rem .75rem; border-radius:7px; white-space:nowrap; }
+.masthead .portfolio-desktop-links a:hover, .masthead .portfolio-mobile-links a:hover, .masthead .portfolio-nav a[aria-current="page"] { color:#14566b; background:#eaf4f6; }
+.masthead .portfolio-mobile-menu { display:none; position:relative; }
+.masthead .portfolio-mobile-menu summary { cursor:pointer; list-style:none; background:#153b52; color:#fff; padding:.5rem .75rem; border-radius:7px; font-size:.8rem; }
+.masthead .portfolio-mobile-menu summary::-webkit-details-marker { display:none; }
+.masthead .portfolio-mobile-links { position:absolute; right:0; top:calc(100% + .65rem); min-width:190px; display:flex; flex-direction:column; padding:.4rem; background:#fff; border:1px solid #e1e8ee; border-radius:10px; box-shadow:0 12px 28px rgba(16,40,61,.14); }
+@media screen and (max-width: 767px) {
+  .masthead .portfolio-desktop-links { display:none; }
+  .masthead .portfolio-mobile-menu { display:block; }
+}
