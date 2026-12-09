@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Academic Background"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -15,9 +15,9 @@ Education
 * M.S. (by Research) in Information Technology, Multimedia University, Malaysia, 2019
 * B.IT.(Hons) in Security Technology, Multimedia University, Malaysia, 2016
 
-Work Experience
+Professional Experience
 ======
-* 2026 -- Current: Research Fellow
+* 2026 -- Present: Research Fellow
   * Singapore Institute of Technology, Singapore
 
 * 2025 -- 2026: Research Fellow
@@ -41,7 +41,7 @@ Work Experience
   * Multimedia University, Malaysia
   * Teaching and Research
 
-Awards and Honors
+Awards and Honours
 ======
 * Best Paper Award, ACISP 2024
 * Best Paper Award, ESORICS 2020
