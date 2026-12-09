@@ -11,8 +11,8 @@ redirect_from:
   <p class="hero-kicker">Applied cryptography / Information security</p>
   <h2>From security proofs<br>to practical deployment.</h2>
   <p>Research Fellow · Singapore Institute of Technology</p>
-  <div class="hero-actions"><a href="#research-areas">Explore research</a><a href="/publications/">Publications</a><a href="/cv/">Curriculum vitae</a></div>
-  <div class="hero-metrics"><div><strong>10</strong><span>Publications listed</span></div><div><strong>6</strong><span>Research areas</span></div><div><strong>2</strong><span>Best paper awards</span></div></div>
+  <div class="hero-actions"><a href="#research-areas">Explore Research</a><a href="/publications/">Publications</a><a href="/cv/">Academic Background</a></div>
+  <div class="hero-metrics"><div><strong>10</strong><span>Publications listed</span></div><div><strong>6</strong><span>Research Areas</span></div><div><strong>2</strong><span>Best paper awards</span></div></div>
 </section>
 
 <div class="toolbar">
@@ -25,14 +25,14 @@ redirect_from:
 <summary><span class="eyebrow">About</span><span class="sec-title">Applied cryptography, from proofs to deployment</span></summary>
 <div class="sec-body" markdown="1">
 
-I am a Research Fellow at [Singapore Institute of Technology (SIT)](https://www.singaporetech.edu.sg/), Singapore, specialising in **applied cryptography** and **information security**. My research spans identity-based cryptography, digital signature security, secure multiparty computation, and privacy-preserving protocols. My current work investigates **post-quantum cryptography (PQC)** with a focus on deployment optimisation for resource-constrained IoT systems, particularly over the MQTTs protocol.
+I am a Research Fellow at [Singapore Institute of Technology (SIT)](https://www.singaporetech.edu.sg/), Singapore, specialising in **applied cryptography** and **information security**. My research spans identity-based cryptography, digital signature security, secure multiparty computation, and privacy-preserving protocols. My current work investigates **post-quantum cryptography (PQC)** with a focus on deployment optimisation for resource-constrained IoT systems, particularly MQTT over mutual TLS (mTLS).
 
 I received my Ph.D. from the University of Wollongong, Australia (2025), where my doctoral research centred on tightening security reductions for identity-based signatures using the Algebraic Group Model (AGM). Prior to my current appointment, I served as a Research Fellow (2025–2026) and previously as a Research Assistant (2019–2021) at the same laboratory at the National University of Singapore — known as NUS-Singtel Cyber Security Laboratory during my earlier tenure, and subsequently renamed NUS-NCS.
 
 <div class="chips">
   <span class="chip">Identity-based cryptography</span>
   <span class="chip">Digital signatures</span>
-  <span class="chip">Post-quantum crypto for IoT (MQTTs)</span>
+  <span class="chip">Post-quantum cryptography for IoT</span>
   <span class="chip">Secure multiparty computation</span>
   <span class="chip">Privacy-preserving inspection</span>
   <span class="chip">AGM &amp; ROM proof techniques</span>
@@ -78,7 +78,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 </details>
 
 <details class="pub-group" open>
-<summary>Identity-based signatures &amp; tight security proofs <span class="count">2 papers</span></summary>
+<summary>Identity-Based Signatures &amp; Tight Security Proofs <span class="count">2 papers</span></summary>
 <div class="pubs">
   <div class="pub">
     <div class="year">2024</div>
@@ -100,7 +100,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 </details>
 
 <details class="pub-group">
-<summary>Anonymous credentials <span class="count">1 paper</span></summary>
+<summary>Anonymous Credentials <span class="count">1 paper</span></summary>
 <div class="pubs">
   <div class="pub">
     <div class="year">2025</div>
@@ -114,7 +114,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 </details>
 
 <details class="pub-group">
-<summary>Privacy-preserving traffic inspection <span class="count">2 papers</span></summary>
+<summary>Privacy-Preserving Traffic Inspection <span class="count">2 papers</span></summary>
 <div class="pubs">
   <div class="pub">
     <div class="year">2020</div>
@@ -175,7 +175,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
 </div>
 </details>
 
-<p style="margin-top: 12px"><a href="/publications/">All publications →</a></p>
+<p style="margin-top: 12px"><a href="/publications/">All Publications →</a></p>
 
 </div>
 </details>
