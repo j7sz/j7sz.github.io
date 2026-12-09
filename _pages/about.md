@@ -63,7 +63,7 @@ I received my Ph.D. from the University of Wollongong, Australia (2025), where m
     <div>
       <p class="title"><a href="/publication/LWD26">Assessing Post-Quantum Certificate-based Authentication for MQTT over mTLS on Resource-Constrained IoT Devices</a></p>
       <p class="meta"><span class="venue">WIFS</span> · Loh, Wong, Dai, Chan, Yar, Keoh</p>
-      <p class="links"><a href="https://github.com/j7sz/Assessing_PQ_MQTT_mTLS_for_IoT">Code</a></p>
+      <p class="links"><a href="https://j7sz.github.io/files/162CameraReady2026392168.pdf">Paper</a><a href="https://j7sz.github.io/files/WIFS2026_presentation.pdf">Slides</a><a href="https://github.com/j7sz/Assessing_PQ_MQTT_mTLS_for_IoT">Code</a></p>
     </div>
   </div>
 </div>
